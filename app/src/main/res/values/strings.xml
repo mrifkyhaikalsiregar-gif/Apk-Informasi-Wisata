@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Purwakarta Tourism</string>
+    <string name="tourism_photo">Foto Objek Wisata</string>
+
+    <string-array name="data_name">
+        <item>Taman Air Mancur Sri Baduga</item>
+        <item>Waduk Jatiluhur</item>
+        <item>Gunung Parang (Via Ferrata)</item>
+        <item>Hidden Valley Hills</item>
+        <item>Giri Tirta Kahuripan</item>
+        <item>Waduk Cirata</item>
+        <item>Hutan Pinus Panyawangan</item>
+        <item>Batu Apung Alam Hijau</item>
+        <item>Sentra Keramik Plered</item>
+        <item>Cikao Park</item>
+    </string-array>
+
+    <array name="data_photo">
+        <item>@drawable/sri_baduga</item>
+        <item>@drawable/jatiluhur</item>
+        <item>@drawable/gunung_parang</item>
+        <item>@drawable/hidden_valley</item>
+        <item>@drawable/giri_tirta</item>
+        <item>@drawable/cirata</item>
+        <item>@drawable/pinus_panyawangan</item>
+        <item>@drawable/batu_apung</item>
+        <item>@drawable/keramik_plered</item>
+        <item>@drawable/cikao_park</item>
+    </array>
+
+    <string-array name="data_description">
+        <item>Taman ini merupakan kebanggaan masyarakat Purwakarta karena memiliki atraksi air mancur terbesar di Asia Tenggara yang dilengkapi dengan teknologi sinar laser dan pencahayaan warna-warni. Pertunjukan air mancur ini biasanya diadakan pada akhir pekan, di mana pancuran air menari mengikuti irama musik di Situ Buleud.</item>
+        <item>Waduk Jatiluhur adalah bendungan terbesar di Indonesia yang dibangun sejak tahun 1957. Selain berfungsi sebagai pembangkit listrik, tempat ini menawarkan panorama alam yang memukau dengan aktivitas wisata seperti berkeliling waduk menggunakan perahu, memancing, hingga menikmati kuliner ikan bakar di pinggir danau.</item>
+        <item>Bagi pecinta adrenalin, Gunung Parang menawarkan pengalaman mendaki tebing andesit tertinggi di Indonesia menggunakan teknik Via Ferrata (tangga besi yang ditanam di tebing). Wisatawan dapat memanjat hingga ketinggian ratusan meter untuk melihat pemandangan Waduk Jatiluhur dari ketinggian yang sangat menantang.</item>
+        <item>Terletak di daerah Ciwareng, Hidden Valley Hills adalah resor dan tempat wisata yang menawarkan konsep arsitektur ala Eropa dengan pilar-pilar megah. Tempat ini menjadi favorit untuk berfoto karena menyajikan pemandangan pegunungan dan hamparan awan yang indah, terutama saat matahari terbit maupun terbenam.</item>
+        <item>Destinasi wisata keluarga ini berada di ketinggian sekitar 500 meter di atas permukaan laut (mdpl). Daya tarik utamanya adalah Skypool atau kolam renang yang seolah-olah menyatu dengan langit, memberikan sensasi berenang di atas awan dengan udara yang sangat sejuk.</item>
+        <item>Selain Waduk Jatiluhur, Purwakarta juga memiliki Waduk Cirata yang berfungsi sebagai Pembangkit Listrik Tenaga Air (PLTA). Kawasan ini populer sebagai destinasi kuliner, di mana pengunjung dapat menikmati hidangan khas nasi liwet dan ikan bakar sambil memandangi hamparan air yang luas.</item>
+        <item>Terletak di lereng Gunung Burangrang, Hutan Pinus Panyawangan menawarkan suasana alam yang asri dan tenang. Tempat ini sangat cocok untuk kegiatan camping, hiking, atau sekadar bersantai di hammock sambil menikmati udara segar di bawah rimbunnya pohon pinus yang menjulang tinggi.</item>
+        <item>Sebuah kawasan wisata terpadu di daerah Wanayasa yang menggabungkan keindahan taman, wahana permainan, dan wisata kuliner. Tempat ini dikenal dengan suasananya yang asri karena dikelilingi oleh pemandangan persawahan dan udara pegunungan yang sejuk.</item>
+        <item>Pusat industri kreatif legendaris di Purwakarta yang sudah mengekspor produknya ke mancanegara. Plered telah menjadi pusat pembuatan keramik sejak zaman kolonial dan menjadi identitas budaya lokal.</item>
+        <item>Taman rekreasi keluarga yang lengkap dengan berbagai wahana, mulai dari waterpark dengan kolam busa, taman satwa, hingga rumah lampion. Cikao Park didesain dengan konsep ramah anak dan memiliki banyak spot foto menarik seperti taman batu warna-warni.</item>
+    </string-array>
+
+    <string-array name="data_location">
+        <item>Nagri Kidul, Kec. Purwakarta, Kabupaten Purwakarta</item>
+        <item>Kec. Jatiluhur, Kabupaten Purwakarta</item>
+        <item>Desa Sukamulya, Kec. Tegalwaru, Kabupaten Purwakarta</item>
+        <item>Desa Ciwareng, Kec. Babakancikao, Kabupaten Purwakarta</item>
+        <item>Desa Wanayasa, Kec. Wanayasa, Kabupaten Purwakarta</item>
+        <item>Kec. Maniis, Kabupaten Purwakarta</item>
+        <item>Desa Pasirwangi, Kec. Ujungjaya, Kabupaten Purwakarta</item>
+        <item>Desa Wanasari, Kec. Wanayasa, Kabupaten Purwakarta</item>
+        <item>Desa Anjun, Kec. Plered, Kabupaten Purwakarta</item>
+        <item>Jl. Raya Sukatani, Desa Cisalada, Kabupaten Purwakarta</item>
+    </string-array>
+
+    <string-array name="data_maps_link">
+        <item>https://maps.app.goo.gl/YhB7GASGCXgB4qqE9</item>
+        <item>https://maps.app.goo.gl/XQcVS199JGQMNgRe7</item>
+        <item>https://maps.app.goo.gl/FQNZoiDEdTuG7J4X9</item>
+        <item>https://maps.app.goo.gl/ZHwnzzWhxqxfo7r1A?g_st=aw</item>
+        <item>https://maps.app.goo.gl/LAaETJzx4L42pqRe6?g_st=aw</item>
+        <item>https://maps.app.goo.gl/mdcbmJBKbV2QHATx5?g_st=aw</item>
+        <item>https://maps.app.goo.gl/YGBxHZvpp2k7ZJRj8?g_st=aw</item>
+        <item>https://maps.app.goo.gl/XEsTyinnApuLKayC7</item>
+        <item>https://maps.app.goo.gl/ePUJ2rRdUvUNskwEA</item>
+        <item>https://maps.app.goo.gl/FKfVLPvALJuygqL96?g_st=aw</item>
+    </string-array>
+
+</resources>
